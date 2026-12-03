@@ -15,7 +15,9 @@
               "state": {
                 "file": "AlgebraLineal/AL 4059 - EXAMEN MODELO Alumno Regular.pdf",
                 "page": 1,
-                "zoom": 1
+                "left": -11,
+                "top": 500,
+                "zoom": 1.3110125050423558
               },
               "icon": "lucide-file-text",
               "title": "AL 4059 - EXAMEN MODELO Alumno Regular"
