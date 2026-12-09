@@ -13,14 +13,14 @@
             "state": {
               "type": "pdf",
               "state": {
-                "file": "AlgebraLineal/AL 4059 - EXAMEN MODELO Alumno Regular.pdf",
-                "page": 1,
-                "left": -11,
-                "top": 845,
-                "zoom": 1.3110125050423558
+                "file": "InformaticaYCalculoNumerico/Libros/chapra.pdf",
+                "page": 150,
+                "left": 24,
+                "top": 383,
+                "zoom": 1.4481095023274646
               },
               "icon": "lucide-file-text",
-              "title": "AL 4059 - EXAMEN MODELO Alumno Regular"
+              "title": "chapra"
             }
           },
           {
@@ -229,8 +229,10 @@
   },
   "active": "03d0c89f2e230d4b",
   "lastOpenFiles": [
-    "AlgebraLineal/AL 4059 - EXAMEN MODELO Alumno Libre.pdf",
+    "InformaticaYCalculoNumerico/Libros/Cpp para ingeniería y ciencias, 2da Ed.pdf",
+    "InformaticaYCalculoNumerico/CalculoNumerico/1. Calculo Numérico Guia.md",
     "AlgebraLineal/AL 4059 - EXAMEN MODELO Alumno Regular.pdf",
+    "AlgebraLineal/AL 4059 - EXAMEN MODELO Alumno Libre.pdf",
     "AlgebraLineal/Bloques/bloque_1_sistemas_lineales_y_geometr_a_en_r3.md",
     "AlgebraLineal/ExamenFinal/plan_de_estudios_final.md",
     "AlgebraLineal/Bloques/ejercicio_1_conjunto_soluci_n_como_combinaci_n_lineal.md",
@@ -261,7 +263,6 @@
     "InformaticaYCalculoNumerico/Clases/a.md",
     "InformaticaYCalculoNumerico/fcefyn.aulavirtual.unc.edu.ar_mod_quiz_attempt.php_attempt=157568&cmid=107012.png",
     "InformaticaYCalculoNumerico/fcefyn.aulavirtual.unc.edu.ar_mod_quiz_attempt.php_attempt=157568&cmid=107012 1.png",
-    "InformaticaYCalculoNumerico/CalculoNumerico/1. Calculo Numérico Guia.md",
     "InformaticaYCalculoNumerico/C++/Funciones Ejercicios.md",
     "InformaticaYCalculoNumerico/CalculoNumerico/Modelado, Teoría de Errores y Serie de Taylor.md",
     "InformaticaYCalculoNumerico/CalculoNumerico/Ajuste de Curvas e Interpolación Polinomial.md",
