@@ -45,3 +45,39 @@ int main() {
     return 0;
 }
 ```
+
+![700](../../{BA770421-A158-4105-A8A9-A8FCFED9A923}.png)
+
+```c++
+#include <iostream>
+#include <iomanip>
+using namespace std;
+
+int main() {
+    // Declaración de variables
+    int X[n], Y[n], xp;
+    //Ingreso de valores
+	for(int i=0; i<n; i++){
+		cin>>X[i];
+		cin>>Y[i];
+	}
+	cin>>xp;
+    // Aplicar la fórmula de Lagrange
+    int sum = 0;
+    int prodc = 1;
+    int fx;
+	for(int i=0; i<n; i++){
+		sum += prodc;
+		for(int j=0; j<n; j++){
+			if(j/=i){
+				
+			}
+		}
+	}
+    
+    //Impresiones
+
+
+    return 0;
+}
+```
