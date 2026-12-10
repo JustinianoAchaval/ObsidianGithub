@@ -32,17 +32,15 @@ int main() {
 
     int tam = ((xu - xi) / dx) + 1;
     // declaración e inicialización de los arreglos
-    int x[tam]; 
+    int x[tam], f[tam]; 
     for (int i = 0; i < tam; i++) { 
 	    x[i] = xi + i * dx; 
     }
-    // recorrer el arreglo
-    
-    
-    //Impresión de mensaje
-    
-    
-    //Impresión de tabla
+    for(int i=0; i<tam; i++){
+	    if((f[i]>0 && f[i+1]<0) || (f[i]<0 && f[i+1]>0)){ 
+		    return 
+	    }
+	}
     
     return 0;
 }
