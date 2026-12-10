@@ -17,7 +17,7 @@ double funcion(double x) {
 
 int main() {
     //Declaración de variables
-    int xi, xu, xv;
+    int xi, xu, xv, dx;
  
     //Ingreso y validación de valores    
     cin>>xi;
@@ -25,13 +25,17 @@ int main() {
 	    cin>>xu;
     }while(xu<xi);
     xv = xu -xi;
-    
+    do { 
+	    cin >> dx; 
+	}while (dx <= 0);
     //Cálculo de la tamaño del arreglo
-    
-    
+
+    int tam = ((xu - xi) / dx) + 1;
     // declaración e inicialización de los arreglos
-    
-    
+    int x[tam]; 
+    for (int i = 0; i < tam; i++) { 
+	    x[i] = xi + i * dx; 
+    }
     // recorrer el arreglo
     
     
